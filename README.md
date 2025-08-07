@@ -1,59 +1,48 @@
-# CountryspaApp
+<div style="display: flex; justify-content: space-between; align-items:center;">
+  <p align="center">
+    <a href="https://www.angular.io/" target="blank">
+      <img src="https://angular.io/assets/images/logos/angular/angular.svg" width="200" alt="Angular Logo"/>
+    </a>
+  </p>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.1.
+  <p align="center">
+    <a href="https://www.typescriptlang.org/" target="blank">
+      <img src="public/typescript.svg" width="200" alt="TypeScript Logo"/>
+    </a>
+  </p>
+</div>
 
-## Development server
+# CountrySPA App
 
-To start a local development server, run:
+Aplicación que te permite buscar Países por Capital, por País o por Región mediante peticiones HTTP a la API [REST Countries](https://restcountries.com/).
 
-```bash
-ng serve
-```
+La App inicia con una pantalla de presentación con un botón al centro que te lleva a la sección de búsquedas, y footer meramente decirativo.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+La página de búsquedas está dividida en dos secciones, la sección de la superior te permite seleccionar el tipo de búsqueda, ya sea por **Capital**, **País** o **Región**.
 
-## Code scaffolding
+En la sección inferior se presentan los resultados en una tabla que despliega información sobre los países que resultan de laconsulta a la API.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Cada una de las coincidencias tiene un enlace, el cual te permitirá abrir información extra sobre el país que estás seleccionando.
 
-```bash
-ng generate component component-name
-```
+La información de las búsquedas y los resultados de las mismas, son persistentes, ya que se guardan en el Caché (usando Maps), por lo que si cambias de pagina o reinicias el navegador, la información de tus últimas búsquedas estarán disponibles.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Algunos conceptos utilizados para la generación de ésta App, son:
 
-```bash
-ng generate --help
-```
+| Conscepto  | Concepto |
+| ------------- | ------------- |
+| 1. Rutas hijas.  | 11. Servicios.  |
+| 2. Rutas Anidadas.  | 12. Reutilización de componentes.  |
+| 3. Creación y comunicación entre componentes.  | 13. Peticiones HTTP.  |
+| 4. [TailwindCSS](https://tailwindcss.com/).  | 14. Operadores de RXJS.  |
+| 5. [DaisyUI](https://daisyui.com/).  | 15. Caché.  |
+| 6. Archivo de rutas por feature / module.  | 16. Router.  |
+| 7. Carga perezosa de módulos de rutas.  | 17. QueryParameters.  |
+| 8. Resources.  | 18. Configuraciones.  |
+| 9. rxResources.  | 19. Debounce.  |
+| 10. Señales.  | 20. Y más.  |
 
-## Building
+Este proyecto fue generado con [Angular CLI](https://github.com/angular/angular-cli) versión 20.1.1.
 
-To build the project run:
+## Servidor de Desarrollo
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Ejecuta `ng serve` para generar un servidor de desarrollo. Navega a `http://localhost:4200/`. La aplicación se recargará automáticamente si cambia alguno de los archivos de origen.
